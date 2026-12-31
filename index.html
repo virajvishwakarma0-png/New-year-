@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Little World ❤️</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+font-family:Georgia,serif;
+background:linear-gradient(140deg,#ffe1ec,#fff5f8,#fbd3e3);
+color:#74334f;
+text-align:center;
+overflow-x:hidden;
+}
+
+header{padding:85px 20px 60px}
+
+h1{
+font-size:clamp(40px,10vw,65px);
+color:#d63384;
+margin:15px 0;
+}
+
+h2{color:#d63384;margin-bottom:20px;font-size:29px}
+
+p{line-height:1.9}
+
+section{
+padding:35px 18px;
+max-width:850px;
+margin:auto;
+}
+
+.card{
+background:#ffffffd9;
+padding:27px 22px;
+border-radius:24px;
+margin:20px auto;
+box-shadow:0 8px 30px #d6338420;
+line-height:1.9;
+}
+
+button{
+background:#d63384;
+color:white;
+border:none;
+padding:15px 25px;
+border-radius:30px;
+font-size:16px;
+margin:18px 5px;
+cursor:pointer;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+}
+
+.gallery img{
+width:100%;
+height:210px;
+object-fit:cover;
+border-radius:17px;
+border:3px solid white;
+}
+
+.reasons{text-align:left}
+
+.letter{text-align:left}
+
+.hidden{display:none}
+
+.heart{
+position:fixed;
+bottom:-30px;
+animation:float 7s linear forwards;
+pointer-events:none;
+z-index:10;
+}
+
+@keyframes float{
+to{transform:translateY(-110vh);opacity:0}
+}
+
+footer{padding:45px 15px;color:#ad507b}
+
+@media(max-width:480px){
+.gallery img{height:165px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div style="font-size:48px">💗</div>
+<h1>Our Little World</h1>
+<p>A little world made just for you, Mosam.</p>
+<p style="margin-top:25px">Three years of memories ❤️</p>
+</header>
+
+<section>
+<div class="card">
+<h2>Hey Mosam! 💕</h2>
+<p>
+I made this little website just for you.
+Every little memory, every smile and every moment
+we shared is special to me.
+</p>
+<p style="margin-top:15px">
+Welcome to Our Little World.
+</p>
+</div>
+</section>
+
+<section>
+<h2>Our Memories 📸</h2>
+<p>Some moments deserve to be remembered forever.</p>
+
+<div class="gallery">
+<img src="photos/photo1.jpg" alt="Memory 1">
+<img src="photos/photo2.jpg" alt="Memory 2">
+<img src="photos/photo3.jpg" alt="Memory 3">
+<img src="photos/photo4.jpg" alt="Memory 4">
+<img src="photos/photo5.jpg" alt="Memory 5">
+<img src="photos/photo6.jpg" alt="Memory 6">
+<img src="photos/photo7.jpg" alt="Memory 7">
+<img src="photos/photo8.jpg" alt="Memory 8">
+</div>
+</section>
+
+<section>
+<h2>Our First Meeting 🌙</h2>
+<div class="card">
+<p>
+Ek raat main tumhe lene aaya tha,
+ek anjaan banke...
+</p>
+<p>
+Aur pata hi nahi chala kab wahi anjaan
+ek jaan-pehchaan ban gaya.
+</p>
+<p>
+Ujjain ki woh raat aaj bhi meri sabse
+khoobsurat yaadon mein se ek hai.
+</p>
+</div>
+</section>
+
+<section>
+<h2>10 Reasons I Love You ❤️</h2>
+<div class="card reasons">
+<p>1. Your beautiful smile.</p>
+<p>2. Your cute little habits.</p>
+<p>3. The memories we created.</p>
+<p>4. Your kindness.</p>
+<p>5. The way you make moments special.</p>
+<p>6. Your beautiful heart.</p>
+<p>7. Your presence in my life.</p>
+<p>8. The little things about you.</p>
+<p>9. The happiness you brought me.</p>
+<p>10. Simply because you are YOU.</p>
+</div>
+</section>
+
+<section>
+<h2>A Letter From My Heart 💌</h2>
+<div class="card letter">
+<h3 style="text-align:center">I'm Sorry, Mosam ❤️</h3>
+
+<p style="margin-top:18px">
+I know I hurt you, and I know my actions
+broke your trust. I don't want to make excuses
+or pretend that a gift can fix everything.
+</p>
+
+<p style="margin-top:15px">
+You deserved honesty from me, and I am
+truly sorry that I failed to give you that.
+</p>
+
+<p style="margin-top:15px">
+I love you so much, but I understand that
+love also means respecting your feelings,
+your decisions and the time you need.
+</p>
+
+<p style="margin-top:15px">
+I don't expect you to forget everything overnight.
+If you ever give me a chance, I want to show
+through my actions that I can do better.
+</p>
+
+<p style="margin-top:20px;text-align:center">
+<b>You deserved better, and I am sorry. ❤️</b>
+</p>
+</div>
+</section>
+
+<section>
+<h2>A Little Surprise 🎁</h2>
+<div class="card">
+<p>There is something special waiting for you.</p>
+
+<button onclick="
+document.getElementById('secret').style.display='block';
+this.style.display='none';
+">
+Open Your Surprise 💗
+</button>
+
+<div id="secret" class="hidden">
+<h2 style="margin-top:20px">You Are Special ❤️</h2>
+<p>
+If you are reading this, know that I still
+treasure every little memory we shared.
+</p>
+<p style="margin-top:15px">
+Thank you for being a part of my story.
+</p>
+<p style="margin-top:15px">
+You will always have a special place
+in my memories.
+</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>Happy New Year 2027 🎆</h2>
+<p>
+I hope this new year brings you happiness,
+peace and beautiful moments.
+</p>
+<p style="margin-top:15px">
+Thank you for being a beautiful part
+of my three-year journey.
+</p>
+<p style="font-size:23px;margin-top:20px">
+With love, always. 💗
+</p>
+</div>
+</section>
+
+<footer>
+Made with love, just for Mosam ❤️<br>
+Our Little World • 2027
+</footer>
+
+<script>
+function createHeart(){
+const heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="💗";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(15+Math.random()*20)+"px";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),7000);
+}
+setInterval(createHeart,800);
+</script>
+
+</body>
+</html>
